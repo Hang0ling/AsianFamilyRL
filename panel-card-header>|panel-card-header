@@ -1,0 +1,61 @@
+348:                <img src={tool.asset} alt={tool.name} />
+408:        <img src={character.asset} alt={character.name} />
+411:            <img src={homeAssets.wrongAsset} alt="" />
+432:        <img src={homeAssets.familyVertical} alt="东亚家庭" />
+451:                <img src={character.asset} alt={character.name} />
+454:                    <img src={homeAssets.wrongAsset} alt="" />
+475:              <img src={tool.asset} alt={tool.name} />
+603:          <div className="panel-card-header">
+604:            <img src={geneDetail.icon} alt={geneDetail.title} />
+674:          <div className="panel-card-header">
+675:            <img src={selectedAgent.asset} alt={selectedAgent.name} />
+684:                <img src={selectedAgent.asset} alt={selectedAgent.name} />
+702:                  <img src={agent.asset} alt={agent.name} />
+726:          <div className="panel-card-header">
+727:            <img src={toolPanels.banner.icon} alt="多 agent 对话" />
+764:        <div className="panel-card-header">
+765:          <img src={tools.find((tool) => tool.id === 'diary')?.asset} alt="日记" />
+833:        <div className="panel-card-header">
+834:          <img src={tools.find((tool) => tool.id === 'report')?.asset} alt="成绩单" />
+876:        <div className="panel-card-header">
+877:          <img src={characters.father.asset} alt="理性的爸爸" />
+995:            <img src={child.profile.asset} alt={child.profile.name} />
+998:                <img src={homeAssets.wrongAsset} alt="" />
+1082:                  <img src={homeAssets.wrongAsset} alt="" />
+1138:        <div className="panel-card-header">
+1139:          <img src={tools.find((tool) => tool.id === 'diary')?.asset} alt="实时日志" />
+1212:        <div className="panel-card-header">
+1213:          <img src={toolPanels.rules.icon} alt="手枪" />
+1290:        <div className="panel-card-header">
+1291:          <img src={toolPanels.rules.icon} alt="规则代码" />
+1306:        <div className="panel-card-header">
+1307:          <img src={tools.find((tool) => tool.id === 'report')?.asset} alt="成绩工作流" />
+1378:        <div className="panel-card-header">
+1379:          <img src={toolPanels.shovel.icon} alt="铁锹" />
+1391:                  <img src={characters[childId].asset} alt={characters[childId].name} />
+1433:        <div className="panel-card-header">
+1434:          <img src={toolPanels.shovel.icon} alt="回退与恢复" />
+1509:        <div className="panel-card-header">
+1510:          <img src={toolPanels.coins.icon} alt="零钱" />
+1550:        <div className="panel-card-header">
+1551:          <img src={toolPanels.coins.icon} alt="厂商账单" />
+1594:        <div className="panel-card-header">
+1595:          <img src={toolPanels.coins.icon} alt="角色总花费" />
+1627:        <div className="panel-card-header">
+1628:          <img src={toolPanels.diary.icon} alt="日记" />
+1652:        <div className="panel-card-header">
+1653:          <img src={toolPanels.diary.icon} alt="日志回放" />
+1703:        <div className="panel-card-header">
+1704:          <img src={toolPanels.report.icon} alt="成绩单" />
+1746:        <div className="panel-card-header">
+1747:          <img src={toolPanels.report.icon} alt="判定流程" />
+1781:        <div className="panel-card-header">
+1782:          <img src={toolPanels.report.icon} alt="判定明细" />
+1855:        <div className="panel-card-header">
+1856:          <img src={toolPanels.banner.icon} alt="横幅" />
+1889:        <div className="panel-card-header">
+1890:          <img src={toolPanels.banner.icon} alt="项目管理" />
+1990:        <div className="panel-card-header">
+1991:          <img src={toolPanels.blackboard.icon} alt="黑板" />
+2069:        <div className="panel-card-header">
+2070:          <img src={panel.icon} alt={panel.title} />
